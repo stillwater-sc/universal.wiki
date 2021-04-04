@@ -22,4 +22,4 @@ int main() {
 }
 ```
 
-All the number systems reside in the namespace `sw::universal`.
+All the number systems reside in the namespace `sw::universal`, and can be brought into your application by including the number system header file located in `$UNIVERAL_ROOT/include/universal/number/...`
