@@ -1,4 +1,4 @@
-The Universal library provides a low-friction environment to start exploring alternatives to IEEE floating-point in your own numerical algorithms, and alternatives to integers for crypto algorithms. 
+The Universal library provides a low-friction environment to start exploring alternatives to IEEE floating-point in numerical algorithms, and alternatives to integers for crypto algorithms. 
 
 The basic use pattern is as simple as:
 
