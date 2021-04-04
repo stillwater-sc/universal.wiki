@@ -13,3 +13,5 @@ The library consists of the following number systems:
 * Kulisch super-accumulator for floating-point: quire<nbits, es, capacity>
 
 C++20 enables constexpr operations for floating-point types.
+
+Universal is used to design and optimize mixed-precision algorithms for HPC and AI applications. In addition to increasing performance and improving energy efficiency, Universal also contains high-performance reproducible computation for safety and reliability applications.
