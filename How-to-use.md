@@ -21,3 +21,5 @@ int main() {
   
 }
 ```
+
+All the number systems reside in the namespace `sw::universal`.
