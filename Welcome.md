@@ -4,7 +4,7 @@ Universal is a C++17/20 header-only library for plug-in replacements of native l
 The library consists of the following number systems:
 
 * adaptive decimal: decimal
-* signed integer: integer<nbits>
+* signed integer: integer\<nbits\>
 * fixed-point: fixpnt<nbits, rbits>
 * linear floating-point: bfloat<nbits, es>
 * tapered floating-point: posit<nbits, es>
