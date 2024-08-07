@@ -3,7 +3,7 @@ The Universal library provides a low-friction environment to start exploring alt
 The basic use pattern is as simple as:
 
 ```code
-#include <universal/number/posit/posit>
+#include <universal/number/posit/posit.hpp>
 
 template<typename Real>
 Real MyKernel(const Real& a, const Real& b) {
